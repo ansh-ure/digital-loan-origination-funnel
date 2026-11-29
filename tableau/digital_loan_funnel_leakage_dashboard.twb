@@ -1,0 +1,2179 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1116.2056                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='8bc5424b9b47d1c26d1d55c64f3b12825da28f3152daac31fbac36dfb7fba9e3' _.fcp.WorkbookFingerprinting.true...creator-author-id='8bc5424b9b47d1c26d1d55c64f3b12825da28f3152daac31fbac36dfb7fba9e3' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='8bc5424b9b47d1c26d1d55c64f3b12825da28f3152daac31fbac36dfb7fba9e3' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='8bc5424b9b47d1c26d1d55c64f3b12825da28f3152daac31fbac36dfb7fba9e3' original-version='18.1' source-build='2026.3.1 (20263.26.1116.2056)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='funnel_stage_summary' inline='true' name='federated.1yddp5q0na4lc7122y3180o6xhs7' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='funnel_stage_summary' name='textscan.11tacr50wdx6lz1d1mt3f040p13y'>
+            <connection class='textscan' directory='C:/Users/Ansh/Downloads' filename='funnel_stage_summary.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.11tacr50wdx6lz1d1mt3f040p13y' name='funnel_stage_summary.csv' table='[funnel_stage_summary#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='stage_order' ordinal='0' />
+            <column datatype='string' name='stage_name' ordinal='1' />
+            <column datatype='integer' name='applicants_reached' ordinal='2' />
+            <column datatype='integer' name='applicants_dropped' ordinal='3' />
+            <column datatype='real' name='stage_conversion_pct' ordinal='4' />
+            <column datatype='real' name='stage_dropoff_pct' ordinal='5' />
+            <column datatype='real' name='overall_from_install_pct' ordinal='6' />
+            <column datatype='real' name='median_step_minutes' ordinal='7' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[funnel_stage_summary.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>stage_order</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[stage_order]</local-name>
+            <parent-name>[funnel_stage_summary.csv]</parent-name>
+            <remote-alias>stage_order</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>stage_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[stage_name]</local-name>
+            <parent-name>[funnel_stage_summary.csv]</parent-name>
+            <remote-alias>stage_name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>applicants_reached</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[applicants_reached]</local-name>
+            <parent-name>[funnel_stage_summary.csv]</parent-name>
+            <remote-alias>applicants_reached</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>applicants_dropped</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[applicants_dropped]</local-name>
+            <parent-name>[funnel_stage_summary.csv]</parent-name>
+            <remote-alias>applicants_dropped</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>stage_conversion_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[stage_conversion_pct]</local-name>
+            <parent-name>[funnel_stage_summary.csv]</parent-name>
+            <remote-alias>stage_conversion_pct</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>stage_dropoff_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[stage_dropoff_pct]</local-name>
+            <parent-name>[funnel_stage_summary.csv]</parent-name>
+            <remote-alias>stage_dropoff_pct</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>overall_from_install_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[overall_from_install_pct]</local-name>
+            <parent-name>[funnel_stage_summary.csv]</parent-name>
+            <remote-alias>overall_from_install_pct</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>median_step_minutes</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[median_step_minutes]</local-name>
+            <parent-name>[funnel_stage_summary.csv]</parent-name>
+            <remote-alias>median_step_minutes</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='funnel_stage_summary.csv' datatype='table' name='[__tableau_internal_object_id__].[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]' role='measure' type='quantitative' />
+      <column caption='Applicants Dropped' datatype='integer' name='[applicants_dropped]' role='measure' type='quantitative' />
+      <column caption='Applicants Reached' datatype='integer' name='[applicants_reached]' role='measure' type='quantitative' />
+      <column caption='Median Step Minutes' datatype='real' name='[median_step_minutes]' role='measure' type='quantitative' />
+      <column caption='Overall From Install Pct' datatype='real' name='[overall_from_install_pct]' role='measure' type='quantitative' />
+      <column caption='Stage Conversion Pct' datatype='real' name='[stage_conversion_pct]' role='measure' type='quantitative' />
+      <column caption='Stage Dropoff Pct' datatype='real' name='[stage_dropoff_pct]' role='measure' type='quantitative' />
+      <column caption='Stage Name' datatype='string' name='[stage_name]' role='dimension' type='nominal' />
+      <column caption='Stage Order' datatype='integer' name='[stage_order]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Ansh/AppData/Local/Temp/TableauTemp/#TableauTemp_1trbwhh18eppjj0zp5irx0ebmgc7.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/22/2026 06:49:57 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>stage_order</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[stage_order]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>stage_order</remote-alias>
+              <ordinal>0</ordinal>
+              <family>funnel_stage_summary.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>stage_name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[stage_name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>stage_name</remote-alias>
+              <ordinal>1</ordinal>
+              <family>funnel_stage_summary.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>applicants_reached</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[applicants_reached]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>applicants_reached</remote-alias>
+              <ordinal>2</ordinal>
+              <family>funnel_stage_summary.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>applicants_dropped</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[applicants_dropped]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>applicants_dropped</remote-alias>
+              <ordinal>3</ordinal>
+              <family>funnel_stage_summary.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>stage_conversion_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[stage_conversion_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>stage_conversion_pct</remote-alias>
+              <ordinal>4</ordinal>
+              <family>funnel_stage_summary.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>stage_dropoff_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[stage_dropoff_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>stage_dropoff_pct</remote-alias>
+              <ordinal>5</ordinal>
+              <family>funnel_stage_summary.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>overall_from_install_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[overall_from_install_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>overall_from_install_pct</remote-alias>
+              <ordinal>6</ordinal>
+              <family>funnel_stage_summary.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>median_step_minutes</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[median_step_minutes]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>median_step_minutes</remote-alias>
+              <ordinal>7</ordinal>
+              <family>funnel_stage_summary.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='funnel_stage_summary.csv' id='funnel_stage_summary.csv_10326417CCE64B9197AC4484F7884B02'>
+            <properties context=''>
+              <relation connection='textscan.11tacr50wdx6lz1d1mt3f040p13y' name='funnel_stage_summary.csv' table='[funnel_stage_summary#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='stage_order' ordinal='0' />
+                  <column datatype='string' name='stage_name' ordinal='1' />
+                  <column datatype='integer' name='applicants_reached' ordinal='2' />
+                  <column datatype='integer' name='applicants_dropped' ordinal='3' />
+                  <column datatype='real' name='stage_conversion_pct' ordinal='4' />
+                  <column datatype='real' name='stage_dropoff_pct' ordinal='5' />
+                  <column datatype='real' name='overall_from_install_pct' ordinal='6' />
+                  <column datatype='real' name='median_step_minutes' ordinal='7' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='segment_leakage_simulation' inline='true' name='federated.1f5xs0v1v158je10lepta1tmusha' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='segment_leakage_simulation' name='textscan.0dnub301hl4d2t1f9fwjw0k1ufb0'>
+            <connection class='textscan' directory='C:/Users/Ansh/Downloads' filename='segment_leakage_simulation.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0dnub301hl4d2t1f9fwjw0k1ufb0' name='segment_leakage_simulation.csv' table='[segment_leakage_simulation#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='string' name='city_tier' ordinal='0' />
+            <column datatype='string' name='channel' ordinal='1' />
+            <column datatype='string' name='ticket_bucket' ordinal='2' />
+            <column datatype='integer' name='total_applicants' ordinal='3' />
+            <column datatype='integer' name='s2_kyc' ordinal='4' />
+            <column datatype='integer' name='s3_bank_stmt' ordinal='5' />
+            <column datatype='integer' name='s4_bureau' ordinal='6' />
+            <column datatype='integer' name='s5_offer' ordinal='7' />
+            <column datatype='integer' name='disbursed_applicants' ordinal='8' />
+            <column datatype='real' name='e2e_conversion_pct' ordinal='9' />
+            <column datatype='real' name='total_requested_inr' ordinal='10' />
+            <column datatype='real' name='actual_disbursed_inr' ordinal='11' />
+            <column datatype='real' name='leaked_pipeline_inr' ordinal='12' />
+            <column datatype='real' name='avg_disbursed_ticket_inr' ordinal='13' />
+            <column datatype='real' name='extra_disbursed_inr_5pp_cut' ordinal='14' />
+            <column datatype='real' name='extra_disbursed_inr_10pp_cut' ordinal='15' />
+            <column datatype='real' name='projected_disbursed_inr_10pp_cut' ordinal='16' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>city_tier</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[city_tier]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>city_tier</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>channel</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[channel]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>channel</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ticket_bucket</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[ticket_bucket]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>ticket_bucket</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_applicants</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_applicants]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>total_applicants</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>s2_kyc</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[s2_kyc]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>s2_kyc</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>s3_bank_stmt</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[s3_bank_stmt]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>s3_bank_stmt</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>s4_bureau</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[s4_bureau]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>s4_bureau</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>s5_offer</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[s5_offer]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>s5_offer</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>disbursed_applicants</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[disbursed_applicants]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>disbursed_applicants</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>e2e_conversion_pct</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[e2e_conversion_pct]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>e2e_conversion_pct</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_requested_inr</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[total_requested_inr]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>total_requested_inr</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>actual_disbursed_inr</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[actual_disbursed_inr]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>actual_disbursed_inr</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>leaked_pipeline_inr</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[leaked_pipeline_inr]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>leaked_pipeline_inr</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>avg_disbursed_ticket_inr</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[avg_disbursed_ticket_inr]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>avg_disbursed_ticket_inr</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>extra_disbursed_inr_5pp_cut</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[extra_disbursed_inr_5pp_cut]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>extra_disbursed_inr_5pp_cut</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>extra_disbursed_inr_10pp_cut</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[extra_disbursed_inr_10pp_cut]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>extra_disbursed_inr_10pp_cut</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>projected_disbursed_inr_10pp_cut</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[projected_disbursed_inr_10pp_cut]</local-name>
+            <parent-name>[segment_leakage_simulation.csv]</parent-name>
+            <remote-alias>projected_disbursed_inr_10pp_cut</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[:Measure Names]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:extra_disbursed_inr_10pp_cut:qk]&quot;' value='10pp Recovery Upside (INR)' />
+          <alias key='&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:leaked_pipeline_inr:qk]&quot;' value='Leaked Pipeline (INR)' />
+          <alias key='&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[usr:Calculation_1626178400903168:qk]&quot;' value=' E2E Conversion (%)' />
+        </aliases>
+      </column>
+      <column caption='Weighted E2E Conversion %' datatype='real' default-format='n#,##0.00&quot;%&quot;;-#,##0.00&quot;%&quot;' name='[Calculation_1626178400903168]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='(SUM([disbursed_applicants]) / SUM([total_applicants])) * 100' />
+      </column>
+      <column caption='segment_leakage_simulation.csv' datatype='table' name='[__tableau_internal_object_id__].[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]' role='measure' type='quantitative' />
+      <column caption='Actual Disbursed Inr' datatype='real' name='[actual_disbursed_inr]' role='measure' type='quantitative' />
+      <column caption='Avg Disbursed Ticket Inr' datatype='real' name='[avg_disbursed_ticket_inr]' role='measure' type='quantitative' />
+      <column caption='Channel' datatype='string' name='[channel]' role='dimension' type='nominal' />
+      <column aggregation='CountD' datatype='string' name='[city_tier]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column caption='Disbursed Applicants' datatype='integer' name='[disbursed_applicants]' role='measure' type='quantitative' />
+      <column caption='E2E Conversion Pct' datatype='real' name='[e2e_conversion_pct]' role='measure' type='quantitative' />
+      <column caption='Extra Disbursed Inr 10Pp Cut' datatype='real' name='[extra_disbursed_inr_10pp_cut]' role='measure' type='quantitative' />
+      <column caption='Extra Disbursed Inr 5Pp Cut' datatype='real' name='[extra_disbursed_inr_5pp_cut]' role='measure' type='quantitative' />
+      <column caption='Leaked Pipeline Inr' datatype='real' name='[leaked_pipeline_inr]' role='measure' type='quantitative' />
+      <column caption='Projected Disbursed Inr 10Pp Cut' datatype='real' name='[projected_disbursed_inr_10pp_cut]' role='measure' type='quantitative' />
+      <column caption='S2 Kyc' datatype='integer' name='[s2_kyc]' role='measure' type='quantitative' />
+      <column caption='S3 Bank Stmt' datatype='integer' name='[s3_bank_stmt]' role='measure' type='quantitative' />
+      <column caption='S4 Bureau' datatype='integer' name='[s4_bureau]' role='measure' type='quantitative' />
+      <column caption='S5 Offer' datatype='integer' name='[s5_offer]' role='measure' type='quantitative' />
+      <column caption='Ticket Bucket' datatype='string' name='[ticket_bucket]' role='dimension' type='nominal' />
+      <column caption='Total Applicants' datatype='integer' name='[total_applicants]' role='measure' type='quantitative' />
+      <column caption='Total Requested Inr' datatype='real' name='[total_requested_inr]' role='measure' type='quantitative' />
+      <column-instance column='[actual_disbursed_inr]' derivation='Sum' name='[sum:actual_disbursed_inr:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[extra_disbursed_inr_10pp_cut]' derivation='Sum' name='[sum:extra_disbursed_inr_10pp_cut:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[extra_disbursed_inr_5pp_cut]' derivation='Sum' name='[sum:extra_disbursed_inr_5pp_cut:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[leaked_pipeline_inr]' derivation='Sum' name='[sum:leaked_pipeline_inr:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Calculation_1626178400903168]' derivation='User' name='[usr:Calculation_1626178400903168:qk]' pivot='key' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Ansh/AppData/Local/Temp/TableauTemp/#TableauTemp_14fbgok0pykwhv1fo4jq10j3phhq.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/22/2026 07:20:26 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>city_tier</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[city_tier]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>city_tier</remote-alias>
+              <ordinal>0</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>channel</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[channel]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>channel</remote-alias>
+              <ordinal>1</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ticket_bucket</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[ticket_bucket]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ticket_bucket</remote-alias>
+              <ordinal>2</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_applicants</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[total_applicants]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_applicants</remote-alias>
+              <ordinal>3</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>45</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>s2_kyc</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[s2_kyc]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>s2_kyc</remote-alias>
+              <ordinal>4</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>43</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>s3_bank_stmt</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[s3_bank_stmt]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>s3_bank_stmt</remote-alias>
+              <ordinal>5</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>42</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>s4_bureau</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[s4_bureau]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>s4_bureau</remote-alias>
+              <ordinal>6</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>40</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>s5_offer</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[s5_offer]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>s5_offer</remote-alias>
+              <ordinal>7</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>40</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>disbursed_applicants</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[disbursed_applicants]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>disbursed_applicants</remote-alias>
+              <ordinal>8</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>40</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>e2e_conversion_pct</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[e2e_conversion_pct]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>e2e_conversion_pct</remote-alias>
+              <ordinal>9</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>44</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_requested_inr</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[total_requested_inr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_requested_inr</remote-alias>
+              <ordinal>10</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>45</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>actual_disbursed_inr</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[actual_disbursed_inr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>actual_disbursed_inr</remote-alias>
+              <ordinal>11</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>45</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>leaked_pipeline_inr</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[leaked_pipeline_inr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>leaked_pipeline_inr</remote-alias>
+              <ordinal>12</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>45</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>avg_disbursed_ticket_inr</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[avg_disbursed_ticket_inr]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>avg_disbursed_ticket_inr</remote-alias>
+              <ordinal>13</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>45</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>extra_disbursed_inr_5pp_cut</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[extra_disbursed_inr_5pp_cut]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>extra_disbursed_inr_5pp_cut</remote-alias>
+              <ordinal>14</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>45</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>extra_disbursed_inr_10pp_cut</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[extra_disbursed_inr_10pp_cut]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>extra_disbursed_inr_10pp_cut</remote-alias>
+              <ordinal>15</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>45</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>projected_disbursed_inr_10pp_cut</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[projected_disbursed_inr_10pp_cut]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>projected_disbursed_inr_10pp_cut</remote-alias>
+              <ordinal>16</ordinal>
+              <family>segment_leakage_simulation.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>45</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-aliased-fields='true' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' palette='blue_teal_10_0' type='palette'>
+            <map to='#2c5985'>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:actual_disbursed_inr:qk]&quot;</bucket>
+            </map>
+            <map to='#45a2b9'>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:extra_disbursed_inr_5pp_cut:qk]&quot;</bucket>
+            </map>
+            <map to='#bce4d8'>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:extra_disbursed_inr_10pp_cut:qk]&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='segment_leakage_simulation.csv' id='segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144'>
+            <properties context=''>
+              <relation connection='textscan.0dnub301hl4d2t1f9fwjw0k1ufb0' name='segment_leakage_simulation.csv' table='[segment_leakage_simulation#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='string' name='city_tier' ordinal='0' />
+                  <column datatype='string' name='channel' ordinal='1' />
+                  <column datatype='string' name='ticket_bucket' ordinal='2' />
+                  <column datatype='integer' name='total_applicants' ordinal='3' />
+                  <column datatype='integer' name='s2_kyc' ordinal='4' />
+                  <column datatype='integer' name='s3_bank_stmt' ordinal='5' />
+                  <column datatype='integer' name='s4_bureau' ordinal='6' />
+                  <column datatype='integer' name='s5_offer' ordinal='7' />
+                  <column datatype='integer' name='disbursed_applicants' ordinal='8' />
+                  <column datatype='real' name='e2e_conversion_pct' ordinal='9' />
+                  <column datatype='real' name='total_requested_inr' ordinal='10' />
+                  <column datatype='real' name='actual_disbursed_inr' ordinal='11' />
+                  <column datatype='real' name='leaked_pipeline_inr' ordinal='12' />
+                  <column datatype='real' name='avg_disbursed_ticket_inr' ordinal='13' />
+                  <column datatype='real' name='extra_disbursed_inr_5pp_cut' ordinal='14' />
+                  <column datatype='real' name='extra_disbursed_inr_10pp_cut' ordinal='15' />
+                  <column datatype='real' name='projected_disbursed_inr_10pp_cut' ordinal='16' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <shared-views>
+    <shared-view name='federated.1f5xs0v1v158je10lepta1tmusha'>
+      <datasources>
+        <datasource caption='segment_leakage_simulation' name='federated.1f5xs0v1v158je10lepta1tmusha' />
+      </datasources>
+      <datasource-dependencies datasource='federated.1f5xs0v1v158je10lepta1tmusha'>
+        <column-instance column='[channel]' derivation='Attribute' name='[attr:channel:nk]' pivot='key' type='nominal' />
+        <column caption='Channel' datatype='string' name='[channel]' role='dimension' type='nominal' />
+        <column aggregation='CountD' datatype='string' name='[city_tier]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+        <column-instance column='[city_tier]' derivation='None' name='[none:city_tier:nk]' pivot='key' type='nominal' />
+        <column-instance column='[ticket_bucket]' derivation='None' name='[none:ticket_bucket:nk]' pivot='key' type='nominal' />
+        <column caption='Ticket Bucket' datatype='string' name='[ticket_bucket]' role='dimension' type='nominal' />
+      </datasource-dependencies>
+      <filter class='categorical' column='[federated.1f5xs0v1v158je10lepta1tmusha].[attr:channel:nk]'>
+        <groupfilter function='level-members' level='[attr:channel:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+      </filter>
+      <filter class='categorical' column='[federated.1f5xs0v1v158je10lepta1tmusha].[none:city_tier:nk]'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[none:city_tier:nk]' member='&quot;Tier 1&quot;' />
+          <groupfilter function='member' level='[none:city_tier:nk]' member='&quot;Tier 2&quot;' />
+          <groupfilter function='member' level='[none:city_tier:nk]' member='&quot;Tier 3&quot;' />
+        </groupfilter>
+        <target field='[federated.1f5xs0v1v158je10lepta1tmusha].[none:city_tier:nk]' />
+      </filter>
+      <filter class='categorical' column='[federated.1f5xs0v1v158je10lepta1tmusha].[none:ticket_bucket:nk]'>
+        <groupfilter function='level-members' level='[none:ticket_bucket:nk]' />
+      </filter>
+    </shared-view>
+  </shared-views>
+  <worksheets>
+    <worksheet name='0. KPI Summary Strip'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true'>KPI Summary Strip</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='segment_leakage_simulation' name='federated.1f5xs0v1v158je10lepta1tmusha' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1f5xs0v1v158je10lepta1tmusha'>
+            <column caption='Weighted E2E Conversion %' datatype='real' default-format='n#,##0.00&quot;%&quot;;-#,##0.00&quot;%&quot;' name='[Calculation_1626178400903168]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='(SUM([disbursed_applicants]) / SUM([total_applicants])) * 100' />
+            </column>
+            <column-instance column='[__tableau_internal_object_id__].[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144:qk]' pivot='key' type='quantitative' />
+            <column caption='segment_leakage_simulation.csv' datatype='table' name='[__tableau_internal_object_id__].[segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144]' role='measure' type='quantitative' />
+            <column caption='Actual Disbursed Inr' datatype='real' name='[actual_disbursed_inr]' role='measure' type='quantitative' />
+            <column-instance column='[channel]' derivation='Attribute' name='[attr:channel:nk]' pivot='key' type='nominal' />
+            <column caption='Avg Disbursed Ticket Inr' datatype='real' name='[avg_disbursed_ticket_inr]' role='measure' type='quantitative' />
+            <column caption='Channel' datatype='string' name='[channel]' role='dimension' type='nominal' />
+            <column aggregation='CountD' datatype='string' name='[city_tier]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column caption='Disbursed Applicants' datatype='integer' name='[disbursed_applicants]' role='measure' type='quantitative' />
+            <column caption='E2E Conversion Pct' datatype='real' name='[e2e_conversion_pct]' role='measure' type='quantitative' />
+            <column caption='Extra Disbursed Inr 10Pp Cut' datatype='real' name='[extra_disbursed_inr_10pp_cut]' role='measure' type='quantitative' />
+            <column caption='Extra Disbursed Inr 5Pp Cut' datatype='real' name='[extra_disbursed_inr_5pp_cut]' role='measure' type='quantitative' />
+            <column caption='Leaked Pipeline Inr' datatype='real' name='[leaked_pipeline_inr]' role='measure' type='quantitative' />
+            <column-instance column='[city_tier]' derivation='None' name='[none:city_tier:nk]' pivot='key' type='nominal' />
+            <column-instance column='[ticket_bucket]' derivation='None' name='[none:ticket_bucket:nk]' pivot='key' type='nominal' />
+            <column caption='Projected Disbursed Inr 10Pp Cut' datatype='real' name='[projected_disbursed_inr_10pp_cut]' role='measure' type='quantitative' />
+            <column caption='S2 Kyc' datatype='integer' name='[s2_kyc]' role='measure' type='quantitative' />
+            <column caption='S3 Bank Stmt' datatype='integer' name='[s3_bank_stmt]' role='measure' type='quantitative' />
+            <column caption='S4 Bureau' datatype='integer' name='[s4_bureau]' role='measure' type='quantitative' />
+            <column caption='S5 Offer' datatype='integer' name='[s5_offer]' role='measure' type='quantitative' />
+            <column-instance column='[actual_disbursed_inr]' derivation='Sum' name='[sum:actual_disbursed_inr:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[avg_disbursed_ticket_inr]' derivation='Sum' name='[sum:avg_disbursed_ticket_inr:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[disbursed_applicants]' derivation='Sum' name='[sum:disbursed_applicants:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[e2e_conversion_pct]' derivation='Sum' name='[sum:e2e_conversion_pct:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[extra_disbursed_inr_10pp_cut]' derivation='Sum' name='[sum:extra_disbursed_inr_10pp_cut:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[extra_disbursed_inr_5pp_cut]' derivation='Sum' name='[sum:extra_disbursed_inr_5pp_cut:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[leaked_pipeline_inr]' derivation='Sum' name='[sum:leaked_pipeline_inr:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[projected_disbursed_inr_10pp_cut]' derivation='Sum' name='[sum:projected_disbursed_inr_10pp_cut:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[s2_kyc]' derivation='Sum' name='[sum:s2_kyc:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[s3_bank_stmt]' derivation='Sum' name='[sum:s3_bank_stmt:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[s4_bureau]' derivation='Sum' name='[sum:s4_bureau:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[s5_offer]' derivation='Sum' name='[sum:s5_offer:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_applicants]' derivation='Sum' name='[sum:total_applicants:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_requested_inr]' derivation='Sum' name='[sum:total_requested_inr:qk]' pivot='key' type='quantitative' />
+            <column caption='Ticket Bucket' datatype='string' name='[ticket_bucket]' role='dimension' type='nominal' />
+            <column caption='Total Applicants' datatype='integer' name='[total_applicants]' role='measure' type='quantitative' />
+            <column caption='Total Requested Inr' datatype='real' name='[total_requested_inr]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1626178400903168]' derivation='User' name='[usr:Calculation_1626178400903168:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1f5xs0v1v158je10lepta1tmusha].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:total_applicants:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[usr:Calculation_1626178400903168:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:leaked_pipeline_inr:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:extra_disbursed_inr_10pp_cut:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.1f5xs0v1v158je10lepta1tmusha].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:total_applicants:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[usr:Calculation_1626178400903168:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:leaked_pipeline_inr:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:extra_disbursed_inr_10pp_cut:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:actual_disbursed_inr:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:avg_disbursed_ticket_inr:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[__tableau_internal_object_id__].[cnt:segment_leakage_simulation.csv_E1777767B1124E00B0704321DAE7F144:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:disbursed_applicants:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:e2e_conversion_pct:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:extra_disbursed_inr_5pp_cut:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:projected_disbursed_inr_10pp_cut:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:s2_kyc:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:s3_bank_stmt:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:s4_bureau:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:s5_offer:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:total_requested_inr:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.1f5xs0v1v158je10lepta1tmusha].[:Measure Names]</column>
+            <column>[federated.1f5xs0v1v158je10lepta1tmusha].[none:ticket_bucket:nk]</column>
+            <column>[federated.1f5xs0v1v158je10lepta1tmusha].[attr:channel:nk]</column>
+            <column>[federated.1f5xs0v1v158je10lepta1tmusha].[none:city_tier:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='label'>
+            <format attr='font-size' scope='rows' value='10' />
+            <format attr='font-weight' scope='rows' value='bold' />
+            <format attr='color' scope='rows' value='#555555' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1f5xs0v1v158je10lepta1tmusha].[Multiple Values]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='20'>&lt;</run>
+                <run bold='true' fontsize='20'>[federated.1f5xs0v1v158je10lepta1tmusha].[Multiple Values]</run>
+                <run bold='true' fontsize='20'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.1f5xs0v1v158je10lepta1tmusha].[:Measure Names]</cols>
+      </table>
+      <simple-id uuid='{DB1F3F59-2DD4-4614-99DC-3B12473177D2}' />
+    </worksheet>
+    <worksheet name='1. Loan Origination Funnel'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontsize='13'>6-Stage Digital Loan Origination Funnel
+</run>
+            <run fontsize='9'>Applicant volume decay, stage drop-off %, and median step duration</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='funnel_stage_summary' name='federated.1yddp5q0na4lc7122y3180o6xhs7' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1yddp5q0na4lc7122y3180o6xhs7'>
+            <column caption='Applicants Dropped' datatype='integer' name='[applicants_dropped]' role='measure' type='quantitative' />
+            <column caption='Applicants Reached' datatype='integer' name='[applicants_reached]' role='measure' type='quantitative' />
+            <column caption='Median Step Minutes' datatype='real' name='[median_step_minutes]' role='measure' type='quantitative' />
+            <column-instance column='[stage_name]' derivation='None' name='[none:stage_name:nk]' pivot='key' type='nominal' />
+            <column caption='Overall From Install Pct' datatype='real' name='[overall_from_install_pct]' role='measure' type='quantitative' />
+            <column caption='Stage Conversion Pct' datatype='real' name='[stage_conversion_pct]' role='measure' type='quantitative' />
+            <column caption='Stage Dropoff Pct' datatype='real' name='[stage_dropoff_pct]' role='measure' type='quantitative' />
+            <column caption='Stage Name' datatype='string' name='[stage_name]' role='dimension' type='nominal' />
+            <column-instance column='[applicants_dropped]' derivation='Sum' name='[sum:applicants_dropped:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[applicants_reached]' derivation='Sum' name='[sum:applicants_reached:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[median_step_minutes]' derivation='Sum' name='[sum:median_step_minutes:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[overall_from_install_pct]' derivation='Sum' name='[sum:overall_from_install_pct:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[stage_conversion_pct]' derivation='Sum' name='[sum:stage_conversion_pct:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[stage_dropoff_pct]' derivation='Sum' name='[sum:stage_dropoff_pct:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1yddp5q0na4lc7122y3180o6xhs7].[none:stage_name:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1yddp5q0na4lc7122y3180o6xhs7].[sum:applicants_reached:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.1yddp5q0na4lc7122y3180o6xhs7].[sum:applicants_reached:qk]' scope='cols' value='' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.1yddp5q0na4lc7122y3180o6xhs7].[none:stage_name:nk]' value='179' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1yddp5q0na4lc7122y3180o6xhs7].[sum:stage_dropoff_pct:qk]' />
+              <text column='[federated.1yddp5q0na4lc7122y3180o6xhs7].[sum:applicants_reached:qk]' />
+              <text column='[federated.1yddp5q0na4lc7122y3180o6xhs7].[sum:stage_dropoff_pct:qk]' />
+              <tooltip column='[federated.1yddp5q0na4lc7122y3180o6xhs7].[sum:stage_conversion_pct:qk]' />
+              <tooltip column='[federated.1yddp5q0na4lc7122y3180o6xhs7].[sum:overall_from_install_pct:qk]' />
+              <tooltip column='[federated.1yddp5q0na4lc7122y3180o6xhs7].[sum:applicants_dropped:qk]' />
+              <tooltip column='[federated.1yddp5q0na4lc7122y3180o6xhs7].[sum:median_step_minutes:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='10'><![CDATA[<[federated.1yddp5q0na4lc7122y3180o6xhs7].[sum:applicants_reached:qk]>    ]]></run>
+                <run><![CDATA[(-<[federated.1yddp5q0na4lc7122y3180o6xhs7].[sum:stage_dropoff_pct:qk]>% drop)]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1yddp5q0na4lc7122y3180o6xhs7].[none:stage_name:nk]</rows>
+        <cols>[federated.1yddp5q0na4lc7122y3180o6xhs7].[sum:applicants_reached:qk]</cols>
+      </table>
+      <simple-id uuid='{C5C4EB65-A5F6-4835-B886-40F97CFDCCEA}' />
+    </worksheet>
+    <worksheet name='2. Revenue Leakage Vs Conversion'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true'>Leaked Pipeline vs. End-to-End Conversion
+</run>
+            <run fontsize='10'>Higher-Ticket loans drive outsized rupee leakage despite lower E2E conversion</run>
+            <run>Æ&#10;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='segment_leakage_simulation' name='federated.1f5xs0v1v158je10lepta1tmusha' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1f5xs0v1v158je10lepta1tmusha'>
+            <column caption='Actual Disbursed Inr' datatype='real' name='[actual_disbursed_inr]' role='measure' type='quantitative' />
+            <column-instance column='[channel]' derivation='Attribute' name='[attr:channel:nk]' pivot='key' type='nominal' />
+            <column-instance column='[city_tier]' derivation='Attribute' name='[attr:city_tier:nk]' pivot='key' type='nominal' />
+            <column-instance column='[e2e_conversion_pct]' derivation='Avg' name='[avg:e2e_conversion_pct:qk]' pivot='key' type='quantitative' />
+            <column caption='Channel' datatype='string' name='[channel]' role='dimension' type='nominal' />
+            <column aggregation='CountD' datatype='string' name='[city_tier]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column caption='Disbursed Applicants' datatype='integer' name='[disbursed_applicants]' role='measure' type='quantitative' />
+            <column caption='E2E Conversion Pct' datatype='real' name='[e2e_conversion_pct]' role='measure' type='quantitative' />
+            <column caption='Extra Disbursed Inr 10Pp Cut' datatype='real' name='[extra_disbursed_inr_10pp_cut]' role='measure' type='quantitative' />
+            <column caption='Leaked Pipeline Inr' datatype='real' name='[leaked_pipeline_inr]' role='measure' type='quantitative' />
+            <column-instance column='[channel]' derivation='None' name='[none:channel:nk]' pivot='key' type='nominal' />
+            <column-instance column='[city_tier]' derivation='None' name='[none:city_tier:nk]' pivot='key' type='nominal' />
+            <column-instance column='[ticket_bucket]' derivation='None' name='[none:ticket_bucket:nk]' pivot='key' type='nominal' />
+            <column-instance column='[actual_disbursed_inr]' derivation='Sum' name='[sum:actual_disbursed_inr:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[disbursed_applicants]' derivation='Sum' name='[sum:disbursed_applicants:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[extra_disbursed_inr_10pp_cut]' derivation='Sum' name='[sum:extra_disbursed_inr_10pp_cut:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[leaked_pipeline_inr]' derivation='Sum' name='[sum:leaked_pipeline_inr:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[total_applicants]' derivation='Sum' name='[sum:total_applicants:qk]' pivot='key' type='quantitative' />
+            <column caption='Ticket Bucket' datatype='string' name='[ticket_bucket]' role='dimension' type='nominal' />
+            <column caption='Total Applicants' datatype='integer' name='[total_applicants]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='quantitative' column='[federated.1f5xs0v1v158je10lepta1tmusha].[sum:actual_disbursed_inr:qk]' included-values='in-range' />
+          <slices>
+            <column>[federated.1f5xs0v1v158je10lepta1tmusha].[attr:channel:nk]</column>
+            <column>[federated.1f5xs0v1v158je10lepta1tmusha].[none:ticket_bucket:nk]</column>
+            <column>[federated.1f5xs0v1v158je10lepta1tmusha].[sum:actual_disbursed_inr:qk]</column>
+            <column>[federated.1f5xs0v1v158je10lepta1tmusha].[none:city_tier:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.1f5xs0v1v158je10lepta1tmusha].[none:ticket_bucket:nk]' value='92' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.1f5xs0v1v158je10lepta1tmusha].[avg:e2e_conversion_pct:qk]' palette='green_gold_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1f5xs0v1v158je10lepta1tmusha].[avg:e2e_conversion_pct:qk]' />
+              <text column='[federated.1f5xs0v1v158je10lepta1tmusha].[sum:leaked_pipeline_inr:qk]' />
+              <text column='[federated.1f5xs0v1v158je10lepta1tmusha].[avg:e2e_conversion_pct:qk]' />
+              <tooltip column='[federated.1f5xs0v1v158je10lepta1tmusha].[sum:total_applicants:qk]' />
+              <tooltip column='[federated.1f5xs0v1v158je10lepta1tmusha].[sum:disbursed_applicants:qk]' />
+              <tooltip column='[federated.1f5xs0v1v158je10lepta1tmusha].[sum:actual_disbursed_inr:qk]' />
+              <tooltip column='[federated.1f5xs0v1v158je10lepta1tmusha].[sum:extra_disbursed_inr_10pp_cut:qk]' />
+              <tooltip column='[federated.1f5xs0v1v158je10lepta1tmusha].[attr:channel:nk]' />
+              <tooltip column='[federated.1f5xs0v1v158je10lepta1tmusha].[attr:city_tier:nk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='10'><![CDATA[<[federated.1f5xs0v1v158je10lepta1tmusha].[sum:leaked_pipeline_inr:qk]>   ]]></run>
+                <run><![CDATA[ (<[federated.1f5xs0v1v158je10lepta1tmusha].[avg:e2e_conversion_pct:qk]>% E2E conv.)]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='right' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.1f5xs0v1v158je10lepta1tmusha].[none:ticket_bucket:nk] / [federated.1f5xs0v1v158je10lepta1tmusha].[none:channel:nk])</rows>
+        <cols>[federated.1f5xs0v1v158je10lepta1tmusha].[sum:leaked_pipeline_inr:qk]</cols>
+      </table>
+      <simple-id uuid='{382DD4C3-749B-406F-B8A7-5BC6B24781B6}' />
+    </worksheet>
+    <worksheet name='3. Revenue Recovery Simulation'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true'>Simulated Disbursed Volume Recovery (+5pp &amp; +10pp Cuts)
+</run>
+            <run fontsize='10'>Incremental INR unlocked by reducing Stage 3 (Bank Statement) &amp; Stage 5 (Offer) drop-off</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='segment_leakage_simulation' name='federated.1f5xs0v1v158je10lepta1tmusha' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1f5xs0v1v158je10lepta1tmusha'>
+            <column caption='Actual Disbursed Inr' datatype='real' name='[actual_disbursed_inr]' role='measure' type='quantitative' />
+            <column-instance column='[channel]' derivation='Attribute' name='[attr:channel:nk]' pivot='key' type='nominal' />
+            <column-instance column='[e2e_conversion_pct]' derivation='Avg' name='[avg:e2e_conversion_pct:qk]' pivot='key' type='quantitative' />
+            <column caption='Channel' datatype='string' name='[channel]' role='dimension' type='nominal' />
+            <column aggregation='CountD' datatype='string' name='[city_tier]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+            <column caption='E2E Conversion Pct' datatype='real' name='[e2e_conversion_pct]' role='measure' type='quantitative' />
+            <column caption='Extra Disbursed Inr 10Pp Cut' datatype='real' name='[extra_disbursed_inr_10pp_cut]' role='measure' type='quantitative' />
+            <column caption='Extra Disbursed Inr 5Pp Cut' datatype='real' name='[extra_disbursed_inr_5pp_cut]' role='measure' type='quantitative' />
+            <column caption='Leaked Pipeline Inr' datatype='real' name='[leaked_pipeline_inr]' role='measure' type='quantitative' />
+            <column-instance column='[city_tier]' derivation='None' name='[none:city_tier:nk]' pivot='key' type='nominal' />
+            <column-instance column='[ticket_bucket]' derivation='None' name='[none:ticket_bucket:nk]' pivot='key' type='nominal' />
+            <column caption='Projected Disbursed Inr 10Pp Cut' datatype='real' name='[projected_disbursed_inr_10pp_cut]' role='measure' type='quantitative' />
+            <column-instance column='[actual_disbursed_inr]' derivation='Sum' name='[sum:actual_disbursed_inr:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[extra_disbursed_inr_10pp_cut]' derivation='Sum' name='[sum:extra_disbursed_inr_10pp_cut:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[extra_disbursed_inr_5pp_cut]' derivation='Sum' name='[sum:extra_disbursed_inr_5pp_cut:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[leaked_pipeline_inr]' derivation='Sum' name='[sum:leaked_pipeline_inr:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[projected_disbursed_inr_10pp_cut]' derivation='Sum' name='[sum:projected_disbursed_inr_10pp_cut:qk]' pivot='key' type='quantitative' />
+            <column caption='Ticket Bucket' datatype='string' name='[ticket_bucket]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1f5xs0v1v158je10lepta1tmusha].[:Measure Names]'>
+            <groupfilter function='union' user:op='manual'>
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:extra_disbursed_inr_10pp_cut:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:extra_disbursed_inr_5pp_cut:qk]&quot;' />
+              <groupfilter function='member' level='[:Measure Names]' member='&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:actual_disbursed_inr:qk]&quot;' />
+            </groupfilter>
+          </filter>
+          <manual-sort column='[federated.1f5xs0v1v158je10lepta1tmusha].[:Measure Names]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:extra_disbursed_inr_10pp_cut:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:extra_disbursed_inr_5pp_cut:qk]&quot;</bucket>
+              <bucket>&quot;[federated.1f5xs0v1v158je10lepta1tmusha].[sum:actual_disbursed_inr:qk]&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <slices>
+            <column>[federated.1f5xs0v1v158je10lepta1tmusha].[:Measure Names]</column>
+            <column>[federated.1f5xs0v1v158je10lepta1tmusha].[none:ticket_bucket:nk]</column>
+            <column>[federated.1f5xs0v1v158je10lepta1tmusha].[attr:channel:nk]</column>
+            <column>[federated.1f5xs0v1v158je10lepta1tmusha].[none:city_tier:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1f5xs0v1v158je10lepta1tmusha].[:Measure Names]' />
+              <text column='[federated.1f5xs0v1v158je10lepta1tmusha].[Multiple Values]' />
+              <tooltip column='[federated.1f5xs0v1v158je10lepta1tmusha].[sum:projected_disbursed_inr_10pp_cut:qk]' />
+              <tooltip column='[federated.1f5xs0v1v158je10lepta1tmusha].[sum:leaked_pipeline_inr:qk]' />
+              <tooltip column='[federated.1f5xs0v1v158je10lepta1tmusha].[avg:e2e_conversion_pct:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1f5xs0v1v158je10lepta1tmusha].[none:ticket_bucket:nk]</rows>
+        <cols>[federated.1f5xs0v1v158je10lepta1tmusha].[Multiple Values]</cols>
+      </table>
+      <simple-id uuid='{50382CBA-7CC3-40BA-907F-5C499B68C5A5}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Digital Loan Origination Funnel &amp; Revenue Leakage Analysis'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true'>&lt;Sheet Name&gt;&#10;</run>
+            <run fontcolor='#666666' fontsize='10'>Stage-by-Stage drop-off diagnosis, segment rupee leakage, and recovery simulation</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style />
+      <size sizing-mode='automatic' />
+      <datasources>
+        <datasource caption='segment_leakage_simulation' name='federated.1f5xs0v1v158je10lepta1tmusha' />
+      </datasources>
+      <datasource-dependencies datasource='federated.1f5xs0v1v158je10lepta1tmusha'>
+        <column-instance column='[channel]' derivation='Attribute' name='[attr:channel:nk]' pivot='key' type='nominal' />
+        <column caption='Channel' datatype='string' name='[channel]' role='dimension' type='nominal' />
+        <column aggregation='CountD' datatype='string' name='[city_tier]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+        <column-instance column='[city_tier]' derivation='None' name='[none:city_tier:nk]' pivot='key' type='nominal' />
+        <column-instance column='[ticket_bucket]' derivation='None' name='[none:ticket_bucket:nk]' pivot='key' type='nominal' />
+        <column caption='Ticket Bucket' datatype='string' name='[ticket_bucket]' role='dimension' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='74363' id='15' param='horz' type-v2='layout-flow' w='90676' x='341' y='25000'>
+            <zone h='74363' id='13' type-v2='layout-basic' w='90676' x='341' y='25000'>
+              <zone h='74363' id='11' param='horz' type-v2='layout-flow' w='45337' x='45680' y='25000'>
+                <zone h='74363' id='5' param='vert' type-v2='layout-flow' w='45337' x='45680' y='25000'>
+                  <zone fixed-size='620' h='50000' id='17' is-fixed='true' name='2. Revenue Leakage Vs Conversion' w='45337' x='45680' y='25000'>
+                    <layout-cache minwidth='274' type-h='cell' type-w='scalable' />
+                    <zone-style>
+                      <format attr='border-color' value='#444444' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                  <zone h='24361' id='19' name='3. Revenue Recovery Simulation' w='45337' x='45680' y='75000'>
+                    <layout-cache cell-count-h='3' minwidth='220' non-cell-size-h='136' type-h='cell' type-w='scalable' />
+                    <zone-style>
+                      <format attr='border-color' value='#444444' />
+                      <format attr='border-style' value='none' />
+                      <format attr='border-width' value='0' />
+                      <format attr='margin' value='4' />
+                    </zone-style>
+                  </zone>
+                </zone>
+              </zone>
+              <zone h='74363' id='12' name='1. Loan Origination Funnel' w='45339' x='341' y='25000'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone fixed-size='52' h='6051' id='7' is-fixed='true' type-v2='title' w='90676' x='341' y='637'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone fixed-size='131' h='18312' id='8' is-fixed='true' name='0. KPI Summary Strip' w='90676' x='341' y='6688'>
+            <layout-cache type-h='cell' type-w='cell' />
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone fixed-size='160' h='98726' id='14' is-fixed='true' param='vert' type-v2='layout-flow' w='8642' x='91017' y='637'>
+            <zone h='5175' id='16' name='1. Loan Origination Funnel' pane-specification-id='0' param='[federated.1yddp5q0na4lc7122y3180o6xhs7].[sum:stage_dropoff_pct:qk]' type-v2='color' w='8302' x='91187' y='955'>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='5175' id='18' name='2. Revenue Leakage Vs Conversion' pane-specification-id='0' param='[federated.1f5xs0v1v158je10lepta1tmusha].[avg:e2e_conversion_pct:qk]' type-v2='color' w='8302' x='91187' y='6130'>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='6847' id='20' name='3. Revenue Recovery Simulation' pane-specification-id='0' param='[federated.1f5xs0v1v158je10lepta1tmusha].[:Measure Names]' type-v2='color' w='8302' x='91187' y='11305'>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='13137' id='21' name='2. Revenue Leakage Vs Conversion' param='[federated.1f5xs0v1v158je10lepta1tmusha].[attr:channel:nk]' type-v2='filter' values='database' w='8302' x='91187' y='18152'>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='8599' id='22' name='2. Revenue Leakage Vs Conversion' param='[federated.1f5xs0v1v158je10lepta1tmusha].[none:ticket_bucket:nk]' type-v2='filter' values='database' w='8302' x='91187' y='31289'>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='8599' id='23' name='2. Revenue Leakage Vs Conversion' param='[federated.1f5xs0v1v158je10lepta1tmusha].[none:city_tier:nk]' type-v2='filter' values='database' w='8302' x='91187' y='39888'>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run bold='true'>&lt;Sheet Name&gt;&#10;</run>
+                <run fontcolor='#666666' fontsize='10'>Stage-by-Stage drop-off diagnosis, segment rupee leakage, and recovery simulation</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1400' minheight='1400' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='27' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98726' id='26' param='vert' type-v2='layout-flow' w='99318' x='341' y='637'>
+                <zone fixed-size='52' h='6051' id='7' type-v2='title' w='90676' x='341' y='637'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='138' h='18312' id='8' is-fixed='true' name='0. KPI Summary Strip' w='90676' x='341' y='6688'>
+                  <layout-cache type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='74363' id='12' is-fixed='true' name='1. Loan Origination Funnel' w='45339' x='341' y='25000'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='5175' id='16' name='1. Loan Origination Funnel' pane-specification-id='0' param='[federated.1yddp5q0na4lc7122y3180o6xhs7].[sum:stage_dropoff_pct:qk]' type-v2='color' w='8302' x='91187' y='955'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='13137' id='21' mode='checkdropdown' name='2. Revenue Leakage Vs Conversion' param='[federated.1f5xs0v1v158je10lepta1tmusha].[attr:channel:nk]' type-v2='filter' values='database' w='8302' x='91187' y='18152'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8599' id='22' mode='checkdropdown' name='2. Revenue Leakage Vs Conversion' param='[federated.1f5xs0v1v158je10lepta1tmusha].[none:ticket_bucket:nk]' type-v2='filter' values='database' w='8302' x='91187' y='31289'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='8599' id='23' mode='checkdropdown' name='2. Revenue Leakage Vs Conversion' param='[federated.1f5xs0v1v158je10lepta1tmusha].[none:city_tier:nk]' type-v2='filter' values='database' w='8302' x='91187' y='39888'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='50000' id='17' is-fixed='true' name='2. Revenue Leakage Vs Conversion' w='45337' x='45680' y='25000'>
+                  <layout-cache minwidth='274' type-h='cell' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='5175' id='18' name='2. Revenue Leakage Vs Conversion' pane-specification-id='0' param='[federated.1f5xs0v1v158je10lepta1tmusha].[avg:e2e_conversion_pct:qk]' type-v2='color' w='8302' x='91187' y='6130'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='187' h='24361' id='19' is-fixed='true' name='3. Revenue Recovery Simulation' w='45337' x='45680' y='75000'>
+                  <layout-cache minwidth='220' type-h='cell' type-w='scalable' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='6847' id='20' name='3. Revenue Recovery Simulation' pane-specification-id='0' param='[federated.1f5xs0v1v158je10lepta1tmusha].[:Measure Names]' type-v2='color' w='8302' x='91187' y='11305'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{26AE320F-FE92-411E-9975-C9861F096936}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='51'>
+    <window class='worksheet' name='1. Loan Origination Funnel'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1yddp5q0na4lc7122y3180o6xhs7].[sum:stage_dropoff_pct:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1yddp5q0na4lc7122y3180o6xhs7].[none:stage_name:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{B4B8408B-A827-499B-83E0-B76A24988AE9}' />
+    </window>
+    <window class='worksheet' name='2. Revenue Leakage Vs Conversion'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1f5xs0v1v158je10lepta1tmusha].[avg:e2e_conversion_pct:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1f5xs0v1v158je10lepta1tmusha].[none:channel:nk]</field>
+            <field>[federated.1f5xs0v1v158je10lepta1tmusha].[none:city_tier:nk]</field>
+            <field>[federated.1f5xs0v1v158je10lepta1tmusha].[none:ticket_bucket:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{846C6E80-1E41-4131-9A22-5BED734CB7BD}' />
+    </window>
+    <window class='worksheet' name='3. Revenue Recovery Simulation'>
+      <cards>
+        <edge name='left'>
+          <strip size='194'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1f5xs0v1v158je10lepta1tmusha].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1f5xs0v1v158je10lepta1tmusha].[:Measure Names]</field>
+            <field>[federated.1f5xs0v1v158je10lepta1tmusha].[none:ticket_bucket:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{F5EA1A6B-A0AD-4541-89FE-6FE8D61FDA0D}' />
+    </window>
+    <window class='worksheet' name='0. KPI Summary Strip'>
+      <cards>
+        <edge name='left'>
+          <strip size='300'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+            <card type='measures' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1f5xs0v1v158je10lepta1tmusha].[:Measure Names]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{AE95F8C6-81CA-47A8-8BC1-55A6F58B3397}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Digital Loan Origination Funnel &amp; Revenue Leakage Analysis'>
+      <viewpoints>
+        <viewpoint name='0. KPI Summary Strip'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='1. Loan Origination Funnel'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='2. Revenue Leakage Vs Conversion'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='3. Revenue Recovery Simulation'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.1f5xs0v1v158je10lepta1tmusha].[:Measure Names]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+      </viewpoints>
+      <active id='14' />
+      <simple-id uuid='{43B928AD-C0FE-40A5-8343-F294EEE07520}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='0. KPI Summary Strip' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAG0ElEQVR4nO3YS2hV2wHG8e+84smJ8caENPioEtA24qAtFArpqCNHKoaIDp0EFIQQXzhS
+      B5mKEx8jwQcixoEzI1gKNi9NTfWaVuxtNDfHqxLNTXLOMcfzSPbuQEztvUKd2NOb7/+DPVhr
+      tBabP2vtHQnDMBRgKlrpBQCVRACwtiQDeJke0x//9GcVygsKw1CzmYzCMFQYhnr+PC2FCxod
+      /fvi3Icn/XxCU1Pf/2g+KOWVzZcWx/j/8nJiTP33Hij97Bs9/uap/npvQGMTL1XKZ3Xv3ohK
+      Qfijd/rhiVd68V/C6nXrlX4xrUd/GdC7+Yi+e/FCv2pp1tPJd/pZXUK10aIePXmm+fKcXr3O
+      qDoZVRBNalkiUFWpoK/jDWqqLmpi+p0SxaxULii/8pdaePU3/WHrLtXXVFV6i/jI04kJ1dav
+      0VcravXPx8+Uf/1Kjet+oQcPH+nXv/u9vh7uV74YUSE/q8SyKlUvW6G3paKCMFRkaX4Ez+vx
+      4zEV52ZUjFSrnJ9VVFKsuk4rauKq0oIy2Zy+nZxSqmalgsK06hrX66vauOazGc0GKS1byCmW
+      Wq7l1UkF+YymFpartjSpmvW/Vcu6+kpvEB8ZfXhf5ViNspPfqvHnGzWVfqbmzb9Rcj6jf3w3
+      o2WJBS0sRFW7YrmkiJ49HVfz6pV6q+T7AJZkA58hMzutmhUrlZmdVkN9Q6WXgwpYDODt27eV
+      XgvwP7dEr0DA51mSf4GAz0UAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYA
+      sEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYA
+      sEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYA
+      sEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYA
+      sEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYA
+      sEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYA
+      sEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYA
+      sEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsEYAsBav9AK+
+      lEwmo56eHrW2tmrz5s3q7+/X8PCwYrGYdu7cqdWrV0uShoaGNDg4qHg8rra2NhWLRV2+fFn1
+      9fXat2+fXr9+rfPnzyuVSmn//v2qrq6u8M7wKWEY6s2bN7p69ara29u1Zs0ajY2N6cqVK0om
+      k+rs7FQymVQYhrp9+7YGBga0YcOGpRvA3bt3lcvlNDMzI0kaGRnR7t271dTUpGj03wffyMiI
+      du3apVWrVikajerEiRPq7OzUnTt31NfXp+HhYXV0dOjJkyfq7e1VW1tbpbaE/2JgYECZTEb5
+      fF5BEOjChQs6fPiwUqmUYrGYJKlQKKi/v1/Hjx/X2bNnl+4VaMuWLdq4cePiOAgCnTlzRqdO
+      nVIul/uP+XPnzunkyZPKZrMqFouqq6vTpk2bNDExoWw2q6amJrW0tCidTldiK/gMkUhEO3bs
+      WDzZS6WS0um0Tp8+rWPHjimTyUiS4vG45ubmdP/+fZVKpaUbwA/t3btX3d3dam5u1uDgoIIg
+      UBiG6ujoUHd3t1paWtTX16dIJKJisajJyUnV19erqqpKc3Nzi2P8NMTjca1du1ZHjx5Va2ur
+      Hjx4oEKhoHg8rkOHDml6elrZbFaRMAzDSi/2S7h+/boePnyoRCKh7du3a2hoSNlsVrlcTgcO
+      HNC1a9e0detW3bx5UzMzM8pms+rq6tLY2Jhu3bqlIAh05MgRjY+Pq6enR0EQ6ODBg2poaKj0
+      1vAJQRDo0qVLGh0dVWNjo9rb2zU+Pq6hoSHNz8+rq6tLFy9e1J49e3Tjxg1NTU0plUot3QB+
+      KAxDlctlJRIJlctl9fb2atu2bZK0OB+JRCS9Pz5jsdjivbFcLisajS6O8dPw4Z1//C6l97GU
+      y2VVVVX5BAB8is03APApBABrBABrBABrBABrBABrBABrBABrBABrBABrBABrBABrBABrBABr
+      BABrBABrBABrBABrBABrBABrBABrBABrBABrBABrBABrBABrBABrBABrBABrBABrBABrBABr
+      BABrBABrBABrBABrBABrBABr/wJGrEuHYo1i3AAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='1. Loan Origination Funnel' width='192'>
+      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
+      SUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='2. Revenue Leakage Vs Conversion' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='3. Revenue Recovery Simulation' width='192'>
+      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
+      TkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Digital Loan Origination Funnel &amp; Revenue Leakage Analysis' width='192'>
+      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
+      RK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>
